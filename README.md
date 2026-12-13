@@ -21,3 +21,9 @@ Price: 25 GEL
 VIP: true
 ==================
 Group total: 55 GEL
+
+
+
+Final price: 20 GEL
+Discount: 5 GEL
+8
